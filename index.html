@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tasty Bites | Delicious Moments</title>
+    <meta name="description" content="Welcome to Tasty Bites. Experience gourmet burgers, pizzas, and hearty pastas in a warm and inviting atmosphere.">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">Tasty <span>Bites</span></a>
+            <nav id="navbar">
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="nav-buttons">
+                    <a href="#menu" class="btn btn-outline" id="orderBtn"><i class="fas fa-shopping-bag"></i> Order Now</a>
+                </div>
+            </nav>
+            <div class="mobile-toggle" id="mobile-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1>Savor the Flavor of <br><span>True Happiness</span></h1>
+            <p>Experience the finest blend of fresh ingredients and culinary passion. Come hungry, leave happy.</p>
+            <div class="hero-btns">
+                <a href="#menu" class="btn btn-primary">Explore Menu</a>
+                <a href="#reservation" class="btn btn-secondary">Book a Table</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Special Menu</h2>
+                <p>Mouth-watering dishes made with love and perfection.</p>
+            </div>
+            
+            <div class="menu-grid">
+                <!-- Menu Item 1 -->
+                <div class="menu-item">
+                    <div class="menu-img">
+                        <img src="images/burger.png" alt="Gourmet Cheeseburger">
+                        <div class="price">$14.99</div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Gourmet Cheeseburger</h3>
+                        <p>Juicy beef patty, melted cheddar, crispy bacon, fresh veggies, and our signature sauce served with loaded fries.</p>
+                        <button class="btn btn-primary order-item-btn"><i class="fas fa-cart-plus"></i> Add to Order</button>
+                    </div>
+                </div>
+
+                <!-- Menu Item 2 -->
+                <div class="menu-item">
+                    <div class="menu-img">
+                        <img src="images/pasta.png" alt="Spicy Arrabbiata Pasta">
+                        <div class="price">$18.50</div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Spicy Arrabbiata Pasta</h3>
+                        <p>Steaming hot red sauce spaghetti, fresh basil, parmesan dust, and authentic Italian spices.</p>
+                        <button class="btn btn-primary order-item-btn"><i class="fas fa-cart-plus"></i> Add to Order</button>
+                    </div>
+                </div>
+
+                <!-- Menu Item 3 (Placeholder / text only or reusing image) -->
+                <div class="menu-item">
+                    <div class="menu-img">
+                        <img src="images/hero.png" alt="Grand Family Feast">
+                        <div class="price">$32.00</div>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Grand Family Feast</h3>
+                        <p>A beautiful spread of our finest pizzas, pastas, and appetizers. Perfect for sharing with loved ones.</p>
+                        <button class="btn btn-primary order-item-btn"><i class="fas fa-cart-plus"></i> Add to Order</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section dark-bg">
+        <div class="container">
+            <div class="section-title">
+                <h2>Food Gallery</h2>
+                <p>A visual taste of our masterfully crafted dishes.</p>
+            </div>
+            
+            <div class="gallery-grid">
+                <img src="images/burger.png" alt="Delicious Burger" class="gallery-img">
+                <img src="images/hero.png" alt="Restaurant Spread" class="gallery-img">
+                <img src="images/pasta.png" alt="Hot Pasta" class="gallery-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about-section">
+        <div class="container about-container">
+            <div class="about-content">
+                <h2>About <span>Tasty Bites</span></h2>
+                <p>Founded with a passion for bringing people together over exceptional food, Tasty Bites started as a small family kitchen. Today, we are proud to offer a diverse menu that celebrates flavors from around the world.</p>
+                <p>We source only the freshest, locally produced ingredients. Whether you're here for a quick lunch, a romantic dinner, or a family gathering, our warm atmosphere and friendly staff ensure every visit is memorable.</p>
+                <div class="stats">
+                    <div class="stat-box">
+                        <i class="fas fa-utensils"></i>
+                        <h4>50+</h4>
+                        <p>Dishes</p>
+                    </div>
+                    <div class="stat-box">
+                        <i class="fas fa-users"></i>
+                        <h4>10k+</h4>
+                        <p>Happy Customers</p>
+                    </div>
+                    <div class="stat-box">
+                        <i class="fas fa-award"></i>
+                        <h4>15</h4>
+                        <p>Awards</p>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image">
+                <img src="images/hero.png" alt="Our Restaurant">
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews-section dark-bg">
+        <div class="container">
+            <div class="section-title">
+                <h2>Customer Reviews</h2>
+                <p>What our lovely guests have to say.</p>
+            </div>
+            
+            <div class="reviews-container">
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"The gourmet cheeseburger was absolutely phenomenal! Best I've had in the city. The loaded fries were a great addition."</p>
+                    <h4>- Sarah Jenkins</h4>
+                </div>
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p>"Amazing ambiance and friendly staff. The spicy arrabbiata hit the spot perfectly. Will definitely come back!"</p>
+                    <h4>- Mark D.</h4>
+                </div>
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"We celebrated our anniversary here and the Grand Family Feast was generous and delicious. Fantastic experience!"</p>
+                    <h4>- The Robinsons</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Form & Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Reservation Form -->
+                <div class="reservation-form" id="reservation">
+                    <h2>Book a Table</h2>
+                    <p>Reserve your spot and enjoy a stunning dinner.</p>
+                    <form id="bookForm">
+                        <div class="input-group">
+                            <input type="text" placeholder="Full Name" required>
+                        </div>
+                        <div class="input-group">
+                            <input type="email" placeholder="Email Address" required>
+                            <input type="tel" placeholder="Phone Number" required>
+                        </div>
+                        <div class="input-group">
+                            <input type="date" required>
+                            <input type="time" required>
+                        </div>
+                        <div class="input-group">
+                            <select required>
+                                <option value="" disabled selected>Number of Guests</option>
+                                <option value="1">1 Person</option>
+                                <option value="2">2 People</option>
+                                <option value="3">3 People</option>
+                                <option value="4">4 People</option>
+                                <option value="5+">5+ People</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary form-btn">Confirm Reservation</button>
+                    </form>
+                </div>
+                
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <h2>Get in Touch</h2>
+                    <p>Have any questions or special requests? Drop us a line!</p>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>123 Culinary Boulevard, Food City, FL 33101</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p>hello@tastybites.com</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-yelp"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <a href="#" class="logo">Tasty <span>Bites</span></a>
+            </div>
+            <p>&copy; 2026 Tasty Bites Restaurant. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Toast Notification for ordering -->
+    <div id="toast" class="toast">Added to your order!</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
